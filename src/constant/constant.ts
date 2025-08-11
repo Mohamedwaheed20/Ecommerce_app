@@ -1,0 +1,12 @@
+export const ImageExtensions = ['image/jpg', 'image/avif', 'image/png']
+export const VideoExtensions = ['video/mp4', 'video/avi', 'video/mov']
+export const DocumentExtensions = ['application/pdf', 'application/json', 'application/docx']
+export const AudioExtensions = ['audio/mpeg', 'audio/ogg', 'audio/wav']
+export const TextExtensions = ['text/plain', 'text/csv', 'text/html']
+export const AllExtensions = [...ImageExtensions, ...VideoExtensions, ...DocumentExtensions, ...AudioExtensions, ...TextExtensions]
+export const ImageExtensionsString = ImageExtensions.join(',')
+export const VideoExtensionsString = VideoExtensions.join(',')
+export const DocumentExtensionsString = DocumentExtensions.join(',')
+export const AudioExtensionsString = AudioExtensions.join(',')
+export const TextExtensionsString = TextExtensions.join(',')
+export const AllExtensionsString = AllExtensions.join(',')
